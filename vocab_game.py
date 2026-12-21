@@ -60,7 +60,7 @@ st.button("🎮 เริ่มเกม", on_click=reset_game)
 
 # ระบบจับเวลา
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(30 - (time.time() - st.session_state.start))
+    time_left = int(200 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.warning(f"⏳ เวลาที่เหลือ: {time_left} วินาที")
